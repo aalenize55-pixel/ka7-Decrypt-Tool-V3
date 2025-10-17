@@ -1,0 +1,86 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #222; /* خلفية داكنة */
+    color: #f0f0f0; /* لون نص فاتح */
+    text-align: center;
+    padding: 20px;
+    direction: ltr; /* لعرض الأدوات جنبًا إلى جنب */
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #66ccff; /* لون أزرق فاتح للعناوين الرئيسية */
+}
+
+h2 {
+    color: #99ee99; /* لون أخضر فاتح لعناوين الأدوات */
+    margin-top: 0;
+}
+
+.main-content {
+    display: flex; /* تفعيل خاصية العرض المتجاور */
+    justify-content: center; /* توسيط المحتوى */
+    gap: 30px; /* المسافة بين الأداتين */
+    flex-wrap: wrap; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tool-wrapper {
+    flex: 1; 
+    min-width: 350px; /* زيادة العرض قليلاً */
+    padding: 20px;
+    background: #333; /* خلفية الصندوق الرئيسي */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); 
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 95%;
+    height: 150px;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #555; 
+    border-radius: 4px;
+    font-size: 16px;
+    resize: none;
+    text-align: right; /* الكتابة من اليمين لليسار */
+    background-color: #444; 
+    color: #eee; 
+}
+
+button {
+    background-color: #28a745; /* لون التشفير (أخضر) */
+    color: white;
+    padding: 10px 15px; 
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px; 
+    margin: 0 5px 20px 5px; 
+    display: inline-block; 
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* تنسيق زر فك الشفرة */
+button:nth-child(2) { /* تحديد الزر الثاني في القائمة (فك شفرة) */
+    background-color: #007bff; /* لون أزرق لفك الشفرة */
+}
+
+button:nth-child(2):hover {
+    background-color: #0056b3;
+}
+
+.footer {
+    clear: both; 
+    margin-top: 30px;
+    font-size: 14px;
+    color: #aaa;
+}

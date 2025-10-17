@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>أداة فك الشفرة</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>أداة فك الشفرة (اتجاهين)</h1>
+    </header>
+
+    <div class="main-content">
+        
+        <div class="tool-wrapper" dir="rtl">
+            <h2>فك الشفرة / تشفير (إنجليزي)</h2>
+            <p>أدخل النص في المربع أدناه:</p>
+            <textarea id="englishInput" placeholder="اكتب النص الإنجليزي الأصلي أو الشفرة هنا"></textarea> 
+
+            <button onclick="convertText('english', 'encrypt')">تشفير</button>
+            <button onclick="convertText('english', 'decrypt')">فك شفرة</button>
+            
+            <p>النتيجة:</p>
+            <textarea id="englishOutput" placeholder="ستظهر النتيجة هنا" readonly></textarea>
+        </div>
+        
+        <div class="tool-wrapper" dir="rtl">
+            <h2>فك الشفرة / تشفير (عربي)</h2>
+            <p>أدخل النص في المربع أدناه:</p>
+            <textarea id="arabicInput" placeholder="اكتب النص العربي الأصلي أو الشفرة هنا"></textarea> 
+
+            <button onclick="convertText('arabic', 'encrypt')">تشفير</button>
+            <button onclick="convertText('arabic', 'decrypt')">فك شفرة</button>
+
+            <p>النتيجة:</p>
+            <textarea id="arabicOutput" placeholder="ستظهر النتيجة هنا" readonly></textarea>
+        </div>
+
+    </div>
+    
+    <div class="footer"> 
+        Made by Ka7
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
